@@ -1,0 +1,50 @@
+
+> caretrack-mrms-backend@1.0.0 dev
+> nodemon --watch src --ext ts --exec ts-node src/server.ts
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): src\**\*[39m
+[33m[nodemon] watching extensions: ts[39m
+[32m[nodemon] starting `ts-node src/server.ts`[39m
+Server is running in development mode on port 5000
+[0mGET /health [32m200[0m 3.424 ms - 54[0m
+[0mGET /health [32m200[0m 0.982 ms - 54[0m
+[0mPOST /api/auth/login [32m200[0m 611.863 ms - 415[0m
+[0mGET /health [32m200[0m 16.595 ms - 54[0m
+[0mPOST /api/auth/login [32m200[0m 180.327 ms - 446[0m
+[0mPOST /api/auth/login [33m401[0m 145.521 ms - 55[0m
+[0mPOST /api/auth/login [32m200[0m 135.726 ms - 415[0m
+[0mGET /api/doctors?limit=1 [32m200[0m 66.806 ms - 392[0m
+[0mGET /api/diagnoses?limit=5 [32m200[0m 129.100 ms - 991[0m
+[0mGET /api/patients?limit=5 [32m200[0m 136.874 ms - 1196[0m
+[0mGET /api/patients?page=1&limit=8&search=&gender=&assignedDoctorId= [32m200[0m 10.623 ms - 1196[0m
+[0mGET /api/doctors?limit=100 [32m200[0m 11.934 ms - 693[0m
+[0mGET /api/diagnoses?page=1&limit=8&search=&severity=&patientId= [32m200[0m 11.170 ms - 991[0m
+[0mGET /api/doctors?page=1&limit=6&search=&department= [32m200[0m 15.206 ms - 691[0m
+[0mGET /api/patients?limit=5 [36m304[0m 9.910 ms - -[0m
+[0mGET /api/doctors?limit=1 [36m304[0m 13.215 ms - -[0m
+[0mGET /api/diagnoses?limit=5 [36m304[0m 13.125 ms - -[0m
+[0mGET /api/patients/46561f62-2d84-4a62-91e3-c15b1b2e95a6 [32m200[0m 14.924 ms - 990[0m
+[0mGET /api/doctors?limit=100 [36m304[0m 12.541 ms - -[0m
+[0mGET /api/patients?page=1&limit=8&search=&gender=&assignedDoctorId= [36m304[0m 15.141 ms - -[0m
+[0mGET /api/doctors?limit=1 [36m304[0m 7.437 ms - -[0m
+[0mGET /api/patients?limit=5 [36m304[0m 7.328 ms - -[0m
+[0mGET /api/diagnoses?limit=5 [36m304[0m 7.167 ms - -[0m
+[0mGET /api/doctors?page=1&limit=6&search=&department= [36m304[0m 4.584 ms - -[0m
+[0mGET /api/doctors?page=1&limit=6&search=&department=Emergency [32m200[0m 8.165 ms - 85[0m
+[0mGET /api/doctors?page=1&limit=6&search=&department= [36m304[0m 3.889 ms - -[0m
+[0mPOST /api/doctors [32m201[0m 22.322 ms - 380[0m
+[0mGET /api/doctors?page=1&limit=6&search=&department= [32m200[0m 7.172 ms - 1008[0m
+[0mGET /api/doctors?page=1&limit=6&search=&department=Internal+Medicine [32m200[0m 3.215 ms - 85[0m
+[0mGET /api/doctors?page=1&limit=6&search=&department= [36m304[0m 6.027 ms - -[0m
+[0mGET /api/diagnoses?page=1&limit=8&search=&severity=&patientId= [36m304[0m 6.157 ms - -[0m
+[0mGET /api/patients?limit=100 [32m200[0m 6.330 ms - 1198[0m
+[0mGET /api/patients?limit=100 [36m304[0m 5.199 ms - -[0m
+[0mPOST /api/auth/login [32m200[0m 123.395 ms - 441[0m
+[0mGET /api/patients?limit=5 [36m304[0m 7.928 ms - -[0m
+[0mGET /api/diagnoses?limit=5 [36m304[0m 5.282 ms - -[0m
+[0mGET /api/diagnoses?page=1&limit=8&search=&severity=&patientId= [36m304[0m 8.177 ms - -[0m
+[0mGET /api/patients?limit=100 [36m304[0m 5.446 ms - -[0m
+[0mGET /api/patients?limit=5 [36m304[0m 6.938 ms - -[0m
+[0mGET /api/diagnoses?limit=5 [36m304[0m 63.641 ms - -[0m

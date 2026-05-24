@@ -1,0 +1,75 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum Role {
+  ADMIN
+  CLINICIAN
+  RECEPTIONIST
+}
+
+enum Severity {
+  MILD
+  MODERATE
+  SEVERE
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  fullName  String
+  role      Role     @default(CLINICIAN)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Doctor {
+  id             String    @id @default(uuid())
+  fullName       String
+  specialization String
+  department     String
+  contactInfo    String
+  email          String    @unique
+  phone          String
+  patients       Patient[]
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+}
+
+model Patient {
+  id                String      @id @default(uuid())
+  fullName          String
+  dateOfBirth       DateTime
+  gender            String
+  email             String      @unique
+  phone             String
+  address           String
+  emergencyContact  String
+  assignedDoctor    Doctor      @relation(fields: [assignedDoctorId], references: [id], onDelete: Restrict)
+  assignedDoctorId  String
+  diagnoses         Diagnosis[]
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
+
+  @@index([assignedDoctorId])
+}
+
+model Diagnosis {
+  id            String   @id @default(uuid())
+  icdCode       String
+  diagnosisName String
+  description   String
+  severity      Severity
+  patient       Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  patientId     String
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@index([patientId])
+}
