@@ -3,3 +3,8 @@ Error Details: AppError: Invalid email or password
   statusCode: 401,
   isOperational: true
 }
+Error Details: AppError: Invalid email or password
+    at login (C:\Users\HP\OneDrive\Desktop\tybt-project\backend\src\controllers\auth.controller.ts:26:13) {
+  statusCode: 401,
+  isOperational: true
+}
